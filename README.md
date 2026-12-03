@@ -1,7 +1,3 @@
-# Olá, eu sou o Pedro 👋
-
-Técnico em Mecatrônica (SENAI) e estudante de Engenharia Mecatrônica (FIAP). Gosto de transformar mecânica, eletrônica e software em máquinas que funcionam.
-
 Meu trabalho aqui está dividido em três frentes:
 
 ## 🤖 Mecatrônica
